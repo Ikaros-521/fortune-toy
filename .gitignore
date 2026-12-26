@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+*.zip
+*.local
+.vite/
+.tmp/
+tools/e2e/out/
+.zcode/
+__pycache__/

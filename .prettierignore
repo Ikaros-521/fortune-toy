@@ -1,0 +1,5 @@
+node_modules
+dist
+pnpm-lock.yaml
+tools/e2e/out
+.tmp
